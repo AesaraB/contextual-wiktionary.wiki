@@ -1,0 +1,12 @@
+# 1.5
+### Popup
+- Added search button
+### Search
+- Added automatic query of titlecase or lowercase (Hello -> hello, michael -> Michael)
+- Added option to preserve case when using the shortcut or context menu
+### Theme
+- Contextual Wiktionary now uses the Acorn Design System (change the theme in preferences if it's broken for you)
+
+# 1.4 (2023-12-19)
+### Triggers
+- You can now call Contextual Wiktionary using a shortcut.
