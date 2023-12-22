@@ -1,5 +1,6 @@
 # 1.5
 ### Popup
+- Header now scrolls with content
 - Added search button
 - Added search history
 ### Search
