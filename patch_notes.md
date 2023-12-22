@@ -4,6 +4,7 @@
 - Added search button
 - Added search history
 ### Search
+- Fixed non ``en`` Wiktionaries and non-compact style no longer working.
 - Added automatic query of titlecase or lowercase (Hello -> hello, michael -> Michael)
 - Added option to preserve case when using the shortcut or context menu
 ### Theme
