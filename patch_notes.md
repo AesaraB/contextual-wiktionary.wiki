@@ -1,6 +1,7 @@
 # 1.5
 ### Popup
 - Added search button
+- Added search history
 ### Search
 - Added automatic query of titlecase or lowercase (Hello -> hello, michael -> Michael)
 - Added option to preserve case when using the shortcut or context menu
