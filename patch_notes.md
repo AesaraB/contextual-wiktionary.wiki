@@ -1,4 +1,4 @@
-# 1.5
+# 1.5 (2023-12-23)
 ### Popup
 - Header now scrolls with content
 - Added search button
