@@ -1,4 +1,5 @@
-# 1.5 (2023-12-23)
+# 1.5
+Published: 2023-12-23
 ### Popup
 - Header now scrolls with content
 - Added search button
@@ -10,6 +11,7 @@
 ### Theme
 - Contextual Wiktionary now uses the Acorn Design System (change the theme in preferences if it's broken for you)
 
-# 1.4 (2023-12-19)
+# 1.4
+Published: 2023-12-20
 ### Triggers
 - You can now call Contextual Wiktionary using a shortcut.
