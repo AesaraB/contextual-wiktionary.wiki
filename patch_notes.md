@@ -9,7 +9,7 @@ Published: 2023-12-23
 - Added automatic query of titlecase or lowercase (Hello -> hello, michael -> Michael)
 - Added option to preserve case when using the shortcut or context menu
 ### Theme
-- Contextual Wiktionary now uses the Acorn Design System (change the theme in preferences if it's broken for you)
+- Contextual Wiktionary now uses an approximation of the Acorn Design System (change the theme in preferences if it's broken for you)
 
 # v1.4
 Published: 2023-12-20
