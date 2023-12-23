@@ -1,4 +1,4 @@
-# v1.5
+# 1.5
 Published: 2023-12-23
 ### Customization
 - Added option to preserve case when using the shortcut or context menu
@@ -14,7 +14,7 @@ Published: 2023-12-23
 #### Theme
 - Contextual Wiktionary now uses an approximation of the Acorn Design System.
 
-# v1.4
+# 1.4
 Published: 2023-12-20
 ### Customisation
 - You can now call Contextual Wiktionary using a shortcut.
